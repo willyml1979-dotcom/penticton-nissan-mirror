@@ -1,7 +1,7 @@
 {
   "dealership": "Penticton Nissan",
-  "generated_at": "2026-12-10T22:34:47",
-  "vehicle_count": 592,
+  "generated_at": "2026-12-10T22:38:50",
+  "vehicle_count": 589,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1735,6 +1735,90 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Hyundai Tucson 2020 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/9c80aa9fd9f8.html",
+      "condition": "new",
+      "price": 22704.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Wrangler 2020 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/a567e7094a1b.html",
+      "condition": "new",
+      "price": 29904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Santa Fe 2021 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/7fa191757ef9.html",
+      "condition": "new",
+      "price": 20904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Tucson 2021 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/3de65c40c3af.html",
+      "condition": "new",
+      "price": 19404.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Wrangler 2021 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/8aa869d7a576.html",
+      "condition": "new",
+      "price": 29904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Wrangler 2022 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/5b191ebc11d6.html",
+      "condition": "new",
+      "price": 42904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Santa Fe 2023 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/7d77faa96691.html",
+      "condition": "new",
+      "price": 31904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Tucson 2023 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/46718a4c9e2e.html",
+      "condition": "new",
+      "price": 25627.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Forte 2023 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/25df1efb5b43.html",
+      "condition": "new",
+      "price": 20904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Dodge Durango 2024 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/3fc03b9937ca.html",
+      "condition": "new",
+      "price": 41829.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Santa Fe 2024 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/1d6b11b3e212.html",
+      "condition": "new",
+      "price": 43404.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Tucson 2024 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/3dd5b6b3ec6d.html",
+      "condition": "new",
+      "price": 26904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2001 Dodge RAM 1500 ",
       "vin": "3B7HF13Z51G215081",
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/dc71f313b053.html",
@@ -2830,17 +2914,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Hyundai Tucson ",
-      "vin": "KM8J3CA46LU222730",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/9c80aa9fd9f8.html",
-      "year": 2020,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 17404.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Jeep Cherokee Trailhawk 4x4, One Owner, Remote Start, Heated Steering Wheel!!in British Columbia",
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/5b31865a8494.html",
       "year": 2020,
@@ -2859,17 +2932,6 @@
       "model": "Gladiator",
       "condition": "unknown",
       "price": 39904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Jeep Wrangler ",
-      "vin": "1C4HJXEG2LW151096",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/a567e7094a1b.html",
-      "year": 2020,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "new",
-      "price": 33904.0,
       "price_currency": "CAD"
     },
     {
@@ -2983,39 +3045,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Hyundai Santa Fe ",
-      "vin": "5NMS3DAJXMH336159",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/7fa191757ef9.html",
-      "year": 2021,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "new",
-      "price": 26404.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Hyundai Tucson ",
-      "vin": "KM8J3CA45MU305325",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/3de65c40c3af.html",
-      "year": 2021,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 19404.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Jeep Wrangler ",
-      "vin": "1C4HJXEG9MW638118",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/8aa869d7a576.html",
-      "year": 2021,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "new",
-      "price": 29404.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 Mazda CX-30 ",
       "vin": "3MVDMBB79MM241360",
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/9c269a5d4d90.html",
@@ -3122,17 +3151,6 @@
       "model": "Cherokee",
       "condition": "unknown",
       "price": 23904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Jeep Wrangler ",
-      "vin": "1C4GJXAG1NW139168",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/5b191ebc11d6.html",
-      "year": 2022,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "new",
-      "price": 36904.0,
       "price_currency": "CAD"
     },
     {
@@ -3279,28 +3297,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Hyundai Santa Fe ",
-      "vin": "5NMS3DAJ5PH563974",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/7d77faa96691.html",
-      "year": 2023,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "new",
-      "price": 29404.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Hyundai Tucson ",
-      "vin": "KM8JBCAE8PU195497",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/46718a4c9e2e.html",
-      "year": 2023,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 23904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Jeep Grand Wagoneer ",
       "vin": "1C4SJVGPXPS552643",
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/3e51d4e1c094.html",
@@ -3375,17 +3371,6 @@
       "model": "Telluride",
       "condition": "unknown",
       "price": 45407.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Kia Forte ",
-      "vin": "3KPF24AD9PE557049",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/25df1efb5b43.html",
-      "year": 2023,
-      "make": "Kia",
-      "model": "Forte",
-      "condition": "new",
-      "price": 21404.0,
       "price_currency": "CAD"
     },
     {
@@ -3538,17 +3523,6 @@
       "make": "Dodge",
       "model": "Durango",
       "condition": "unknown",
-      "price": 43797.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Dodge Durango ",
-      "vin": "1C4RDJDG1RC241649",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/3fc03b9937ca.html",
-      "year": 2024,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "new",
       "price": 43797.0,
       "price_currency": "CAD"
     },
@@ -3715,28 +3689,6 @@
       "model": "Venue",
       "condition": "unknown",
       "price": 19404.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Hyundai Santa Fe ",
-      "vin": "5NMP4DGL0RH014181",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/1d6b11b3e212.html",
-      "year": 2024,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "new",
-      "price": 39404.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Hyundai Tucson ",
-      "vin": "KM8JCCDE9RU329557",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/3dd5b6b3ec6d.html",
-      "year": 2024,
-      "make": "Hyundai",
-      "model": "Tucson",
-      "condition": "new",
-      "price": 28904.0,
       "price_currency": "CAD"
     },
     {
@@ -5049,26 +5001,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Nissan Kicks SR PREMIUM AWDin British Columbia",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/4d9af15084ba.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "new",
-      "price": 34643.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Nissan Kicks SR PREMIUM AWDin British Columbia",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/61ea91f54aac.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "new",
-      "price": 34643.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Nissan Kicks SV AWDin British Columbia",
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/4f17c92b3d0c.html",
       "year": 2026,
@@ -5106,16 +5038,6 @@
       "model": "Rogue",
       "condition": "new",
       "price": 38478.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Nissan Rogue Rock Creek AWDin British Columbia",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/638099493a97.html",
-      "year": 2026,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "new",
-      "price": 39478.0,
       "price_currency": "CAD"
     },
     {
