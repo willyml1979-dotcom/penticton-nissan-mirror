@@ -1,17 +1,10 @@
 {
   "dealership": "Penticton Nissan",
-  "generated_at": "2026-12-09T21:51:04",
-  "vehicle_count": 582,
+  "generated_at": "2026-12-10T22:34:47",
+  "vehicle_count": 592,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "Chevrolet Silverado 3500 2004 for salein British Columbia",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/e2e35b24c33a.html",
-      "condition": "unknown",
-      "price": 25904.0,
-      "price_currency": "CAD"
-    },
     {
       "name": "BMW 3 Series 2011 for salein British Columbia",
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/c67e2a029a6a.html",
@@ -20,10 +13,31 @@
       "price_currency": "CAD"
     },
     {
+      "name": "GMC Sierra 1500 2011 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/7c37c30c62af.html",
+      "condition": "unknown",
+      "price": 9709.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Mustang 2012 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/7db15008c5d4.html",
+      "condition": "unknown",
+      "price": 20904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Jeep Wrangler 2013 for salein British Columbia",
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/3ec39dae9cff.html",
       "condition": "unknown",
       "price": 21904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Matrix 2014 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/358a7fd386a4.html",
+      "condition": "unknown",
+      "price": 14904.0,
       "price_currency": "CAD"
     },
     {
@@ -94,6 +108,13 @@
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/57204a6d0ed4.html",
       "condition": "unknown",
       "price": 19904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Dodge Journey 2017 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/532d87ade36d.html",
+      "condition": "unknown",
+      "price": 12904.0,
       "price_currency": "CAD"
     },
     {
@@ -178,6 +199,13 @@
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/abb6eb79343b.html",
       "condition": "unknown",
       "price": 36904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Audi Q7 2018 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/1e79df1acd66.html",
+      "condition": "unknown",
+      "price": 24904.0,
       "price_currency": "CAD"
     },
     {
@@ -335,17 +363,17 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda CX-5 2019 for salein British Columbia",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/832a777facba.html",
-      "condition": "unknown",
-      "price": 20904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mitsubishi Eclipse Cross 2019 for salein British Columbia",
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/fb67d17a47c1.html",
       "condition": "unknown",
       "price": 16904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Murano 2019 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/9189286a91b6.html",
+      "condition": "unknown",
+      "price": 20904.0,
       "price_currency": "CAD"
     },
     {
@@ -535,6 +563,13 @@
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/c8883e32c592.html",
       "condition": "unknown",
       "price": 32904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota 4Runner 2020 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/0ea043e8757b.html",
+      "condition": "unknown",
+      "price": 53904.0,
       "price_currency": "CAD"
     },
     {
@@ -1014,10 +1049,38 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Jeep Wrangler 2022 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/5b191ebc11d6.html",
+      "condition": "unknown",
+      "price": 42904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Sorento 2022 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/3be3ff042a0b.html",
+      "condition": "unknown",
+      "price": 27904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lincoln Corsair 2022 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/f7ceea54d5d7.html",
+      "condition": "unknown",
+      "price": 29797.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Mitsubishi Mirage 2022 for salein British Columbia",
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/778b19d9c4cb.html",
       "condition": "unknown",
       "price": 16904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mitsubishi Outlander 2022 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/70f60a5ac275.html",
+      "condition": "unknown",
+      "price": 25809.0,
       "price_currency": "CAD"
     },
     {
@@ -1035,6 +1098,69 @@
       "price_currency": "CAD"
     },
     {
+      "name": "RAM 1500 2022 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/247812626c0b.html",
+      "condition": "unknown",
+      "price": 46904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 2500 2022 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/c8e7e8eacb64.html",
+      "condition": "unknown",
+      "price": 52904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 3500 2022 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/dfec36329a87.html",
+      "condition": "unknown",
+      "price": 57904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota RAV4 2022 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/d3b24687cd48.html",
+      "condition": "unknown",
+      "price": 31127.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Audi Q5 2023 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/63b6651c5c99.html",
+      "condition": "unknown",
+      "price": 30904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Malibu 2023 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/92883454ccfd.html",
+      "condition": "unknown",
+      "price": 19904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford E-series 2023 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/a7f474ac3d72.html",
+      "condition": "unknown",
+      "price": 50404.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford F-150 2023 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/7b14e50b0b08.html",
+      "condition": "unknown",
+      "price": 64904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "GMC Yukon XL 2023 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/dc60f6983d16.html",
+      "condition": "unknown",
+      "price": 73904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Genesis G80 2023 for salein British Columbia",
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/673b19d0df34.html",
       "condition": "unknown",
@@ -1042,10 +1168,24 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Genesis GV70 2023 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/68afd409440e.html",
+      "condition": "unknown",
+      "price": 47904.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Honda Accord Sedan 2023 for salein British Columbia",
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/9a4469c0f307.html",
       "condition": "unknown",
       "price": 26904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Elantra 2023 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/1b9028106a83.html",
+      "condition": "unknown",
+      "price": 19404.0,
       "price_currency": "CAD"
     },
     {
@@ -1217,10 +1357,24 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Jeep Wrangler 2024 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/da98d6f5d30f.html",
+      "condition": "unknown",
+      "price": 35809.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Kia Sorento 2024 for salein British Columbia",
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/cad074045768.html",
       "condition": "unknown",
       "price": 41904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Soul 2024 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/b5cde0b7cf06.html",
+      "condition": "unknown",
+      "price": 24904.0,
       "price_currency": "CAD"
     },
     {
@@ -1249,6 +1403,13 @@
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/123bcbf64051.html",
       "condition": "unknown",
       "price": 31904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Grand Highlander Hybrid 2024 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/07de013c7f49.html",
+      "condition": "unknown",
+      "price": 50468.0,
       "price_currency": "CAD"
     },
     {
@@ -1441,6 +1602,13 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Volkswagen Jetta GLI 2025 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/79b3976022e4.html",
+      "condition": "unknown",
+      "price": 33809.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Chevrolet Equinox 2026 for salein British Columbia",
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/faed2c12ba0c.html",
       "condition": "unknown",
@@ -1466,6 +1634,20 @@
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/1ffe8dde1fe6.html",
       "condition": "unknown",
       "price": 35904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Honda HR-V 2026 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/492425224475.html",
+      "condition": "unknown",
+      "price": 36904.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai IONIQ 5 2026 for salein British Columbia",
+      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/aad6066cf55a.html",
+      "condition": "unknown",
+      "price": 64904.0,
       "price_currency": "CAD"
     },
     {
@@ -1713,17 +1895,6 @@
       "model": "Golf GTI",
       "condition": "unknown",
       "price": 17809.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 Ford Flex ",
-      "vin": "2FMHK6DT0GBA08575",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/01191a906900.html",
-      "year": 2016,
-      "make": "Ford",
-      "model": "Flex",
-      "condition": "unknown",
-      "price": 9908.0,
       "price_currency": "CAD"
     },
     {
@@ -2956,17 +3127,6 @@
     {
       "name": "2022 Jeep Wrangler ",
       "vin": "1C4GJXAG1NW139168",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/5b191ebc11d6.html",
-      "year": 2022,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "unknown",
-      "price": 35904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Jeep Wrangler ",
-      "vin": "1C4GJXAG1NW139168",
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/new/5b191ebc11d6.html",
       "year": 2022,
       "make": "Jeep",
@@ -2984,39 +3144,6 @@
       "model": "Seltos",
       "condition": "unknown",
       "price": 20904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Kia Sorento ",
-      "vin": "5XYRHDLFXNG084269",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/3be3ff042a0b.html",
-      "year": 2022,
-      "make": "Kia",
-      "model": "Sorento",
-      "condition": "unknown",
-      "price": 30908.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Lincoln Corsair ",
-      "vin": "5LMCJ2DH7NUL11570",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/f7ceea54d5d7.html",
-      "year": 2022,
-      "make": "Lincoln",
-      "model": "Corsair",
-      "condition": "unknown",
-      "price": 32904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Mitsubishi Outlander ",
-      "vin": "JA4J4UA85NZ607559",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/70f60a5ac275.html",
-      "year": 2022,
-      "make": "Mitsubishi",
-      "model": "Outlander",
-      "condition": "unknown",
-      "price": 28904.0,
       "price_currency": "CAD"
     },
     {
@@ -3053,50 +3180,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 RAM 1500 ",
-      "vin": "1C6SRFJT8NN107373",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/247812626c0b.html",
-      "year": 2022,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "unknown",
-      "price": 44904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 RAM 2500 ",
-      "vin": "3C6UR5JLXNG178201",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/c8e7e8eacb64.html",
-      "year": 2022,
-      "make": "RAM",
-      "model": "2500",
-      "condition": "unknown",
-      "price": 58904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 RAM 3500 ",
-      "vin": "3C63R3DJ7NG264852",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/dfec36329a87.html",
-      "year": 2022,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "unknown",
-      "price": 50904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Toyota RAV4 ",
-      "vin": "2T3R1RFV5NC275136",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/d3b24687cd48.html",
-      "year": 2022,
-      "make": "Toyota",
-      "model": "RAV4",
-      "condition": "unknown",
-      "price": 36904.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Volkswagen Tiguan ",
       "vin": "3VV2B7AXXNM020902",
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/5dd97b5bcca9.html",
@@ -3119,72 +3202,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Audi Q5 ",
-      "vin": "WA1EAAFY7P2039974",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/63b6651c5c99.html",
-      "year": 2023,
-      "make": "Audi",
-      "model": "Q5",
-      "condition": "unknown",
-      "price": 32704.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Chevrolet Malibu ",
-      "vin": "1G1ZD5ST1PF241372",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/92883454ccfd.html",
-      "year": 2023,
-      "make": "Chevrolet",
-      "model": "Malibu",
-      "condition": "unknown",
-      "price": 24904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Ford E-series ",
-      "vin": "1FDWE4FK1PDD37674",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/a7f474ac3d72.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "E-series",
-      "condition": "unknown",
-      "price": 52904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Ford F-150 ",
-      "vin": "1FTEW1EP6PFB04676",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/7b14e50b0b08.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "unknown",
-      "price": 48904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 GMC Yukon XL ",
-      "vin": "1GKS2GKDXPR272285",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/dc60f6983d16.html",
-      "year": 2023,
-      "make": "GMC",
-      "model": "Yukon XL",
-      "condition": "unknown",
-      "price": 77904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Genesis GV70 ",
-      "vin": "KMUMCDTCXPU143138",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/68afd409440e.html",
-      "year": 2023,
-      "make": "Genesis",
-      "model": "GV70",
-      "condition": "unknown",
-      "price": 54709.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Honda Accord Sedan EX FWD, Low Km's, Sunroof, Blind Spot Warning, Heated Seats!!in British Columbia",
       "vin": "1HGCY1F30PA800641",
       "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/ee9f1ac1bebc.html",
@@ -3193,17 +3210,6 @@
       "model": "Accord",
       "condition": "unknown",
       "price": 26904.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Hyundai Elantra ",
-      "vin": "KMHLN4AG3PU515364",
-      "url": "https://willyml1979-dotcom.github.io/penticton-nissan-mirror/inventory/1b9028106a83.html",
-      "year": 2023,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "unknown",
-      "price": 21904.0,
       "price_currency": "CAD"
     },
     {
